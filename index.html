@@ -52,8 +52,17 @@
 </p>
 <p>
   If you have questions about this privacy policy, contact us at
-  <a href="mailto:vinaymaha@gmail.com">vinaymaha@gmail.com</a>.
+  <a id="contact-email" href="#">the email address below</a>.
 </p>
+<script>
+  (function () {
+    var user = "vinaymaha";
+    var domain = "gmail.com";
+    var link = document.getElementById("contact-email");
+    link.href = "mailto:" + user + "@" + domain;
+    link.textContent = user + "@" + domain;
+  })();
+</script>
 
 <h2>Terms of Service</h2>
 <ol>
